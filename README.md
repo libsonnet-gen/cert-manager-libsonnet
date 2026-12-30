@@ -17,13 +17,17 @@ jb install github.com/libsonnet-gen/cert-manager-libsonnet@main
 Import the upstream version you want to use:
 
 ```jsonnet
-local lib = import 'vendor/github.com/libsonnet-gen/cert-manager-libsonnet/1.19.1/main.libsonnet';
+local lib = import 'vendor/github.com/libsonnet-gen/cert-manager-libsonnet/1.22.0/main.libsonnet';
 ```
 
 The generated object provides `withXyz()`, `withXyzMixin()`, `mapXyz()`, and nested field helpers. See the version's `main.libsonnet` for its entry points.
 
 ## Available versions
 
+- [`1.22.0`](./1.22.0/main.libsonnet)
+- [`1.21.4`](./1.21.4/main.libsonnet)
+- [`1.21.3`](./1.21.3/main.libsonnet)
+- [`1.20.5`](./1.20.5/main.libsonnet)
 - [`1.19.1`](./1.19.1/main.libsonnet)
 - [`1.18.3`](./1.18.3/main.libsonnet)
 - [`1.17.3`](./1.17.3/main.libsonnet)
